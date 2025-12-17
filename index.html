@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 30</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-button:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 30: Simulado da Prova B1 🇮🇹<br>(Simulazione della Prova B1)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Congratulazioni!</em> Você chegou à aula final do Módulo 3, o passo decisivo rumo à sua cidadania. Esta não é uma aula comum, mas sim um <strong>simulado prático</strong> da Prova B1 de proficiência. Vamos testar todas as habilidades que você desenvolveu até agora. A lição está estruturada para espelhar as quatro partes do exame oficial: compreensão auditiva (<em>ascolto</em>), leitura (<em>lettura</em>), escrita (<em>scrittura</em>) e oral (<em>orale</em>). O objetivo é familiarizar você com o formato das questões e te dar a confiança necessária para o grande dia. Respire fundo e mostre tudo o que você aprendeu. <em>Questo è il momento della verità. In bocca al lupo!</em> (Esta é a hora da verdade. Boa sorte!)</p>
+
+<!-- Estrutura da Prova -->
+<h2>2. Estrutura da Prova B1 Cidadania</h2>
+<div class="nota-gramatical">
+  <h4>💡 Le Quattro Parti dell'Esame</h4>
+  <p>O exame B1 para a cidadania avalia sua capacidade de usar o italiano em situações cotidianas. Ele é dividido em quatro competências:</p>
+  <ul>
+    <li><strong>Prova di Ascolto (Compreensão Auditiva):</strong> Você ouvirá áudios curtos (diálogos, anúncios) e deverá responder a perguntas de múltipla escolha sobre o que ouviu.</li>
+    <li><strong>Prova di Lettura (Compreensão de Leitura):</strong> Você lerá textos curtos (e-mails, artigos, anúncios) e responderá a perguntas de múltipla escolha para demonstrar que entendeu as informações principais.</li>
+    <li><strong>Prova di Scrittura (Produção Escrita):</strong> Você deverá escrever dois textos curtos. Geralmente, um e-mail ou uma mensagem informal e um texto narrativo/descritivo sobre um tema familiar (sua família, suas últimas férias, etc.).</li>
+    <li><strong>Prova Orale (Produção Oral):</strong> A prova oral tem duas partes. Na primeira, você fará uma breve apresentação pessoal. Na segunda, participará de um diálogo curto com o examinador sobre um tema do dia a dia (organizar algo, escolher uma opção, etc.).</li>
+  </ul>
+</div>
+
+<!-- Prova di Ascolto -->
+<h2>3. Prova di Ascolto (Simulazione)</h2>
+<div class="secao-exercicios">
+  <h4>Instruções</h4>
+  <p>Leia o diálogo a seguir como se você estivesse ouvindo (ou clique no botão para ouvir). Depois, responda à pergunta de múltipla escolha.</p>
+  <p><strong>Dialogo al telefono:</strong> <button class="audio-button" onclick="playAudio('Anna: Pronto, Marco? Marco: Ciao Anna! Dimmi tutto. Anna: Senti, volevo chiederti un favore. Sabato prossimo è il compleanno di mia madre e vorrei organizzarle una festa a sorpresa. Mi daresti una mano? Marco: Certo! Che bella idea! Di cosa hai bisogno? Anna: Allora, io penserò alla torta e alle decorazioni. Tu potresti occuparti delle bevande? Potresti comprare del prosecco e qualche succo di frutta. Marco: Va benissimo. E per il regalo, hai già pensato a qualcosa? Anna: Sì, le compreremo quel libro di cui ci ha parlato tanto. Io vado a prenderlo venerdì pomeriggio. Marco: Perfetto. Allora ci sentiamo venerdì sera per gli ultimi dettagli. A dopo!')">🔊 Ouvir Diálogo Completo</button></p>
+  
+  <p><strong>Anna:</strong> Pronto, Marco? <button class="audio-button" onclick="playAudio('Pronto, Marco?')">🔊</button></p>
+  <p><strong>Marco:</strong> Ciao Anna! Dimmi tutto. <button class="audio-button" onclick="playAudio('Ciao Anna! Dimmi tutto.')">🔊</button></p>
+  <p><strong>Anna:</strong> Senti, volevo chiederti un favore. Sabato prossimo è il compleanno di mia madre e vorrei organizzarle una festa a sorpresa. Mi daresti una mano? <button class="audio-button" onclick="playAudio('Senti, volevo chiederti un favore. Sabato prossimo è il compleanno di mia madre e vorrei organizzarle una festa a sorpresa. Mi daresti una mano?')">🔊</button></p>
+  <p><strong>Marco:</strong> Certo! Che bella idea! Di cosa hai bisogno? <button class="audio-button" onclick="playAudio('Certo! Che bella idea! Di cosa hai bisogno?')">🔊</button></p>
+  <p><strong>Anna:</strong> Allora, io penserò alla torta e alle decorazioni. Tu potresti occuparti delle bevande? Potresti comprare del prosecco e qualche succo di frutta. <button class="audio-button" onclick="playAudio('Allora, io penserò alla torta e alle decorazioni. Tu potresti occuparti delle bevande? Potresti comprare del prosecco e qualche succo di frutta.')">🔊</button></p>
+  <p><strong>Marco:</strong> Va benissimo. E per il regalo, hai già pensato a qualcosa? <button class="audio-button" onclick="playAudio('Va benissimo. E per il regalo, hai già pensato a qualcosa?')">🔊</button></p>
+  <p><strong>Anna:</strong> Sì, le compreremo quel libro di cui ci ha parlato tanto. Io vado a prenderlo venerdì pomeriggio. <button class="audio-button" onclick="playAudio('Sì, le compreremo quel libro di cui ci ha parlato tanto. Io vado a prenderlo venerdì pomeriggio.')">🔊</button></p>
+  <p><strong>Marco:</strong> Perfetto. Allora ci sentiamo venerdì sera per gli ultimi dettagli. A dopo! <button class="audio-button" onclick="playAudio('Perfetto. Allora ci sentiamo venerdì sera per gli ultimi dettagli. A dopo!')">🔊</button></p>
+
+  <h4>Domanda:</h4>
+  <p>Di cosa si occuperà Marco per la festa?</p>
+  <ol type="A">
+    <li>Della torta e delle decorazioni.</li>
+    <li>Del regalo per la madre di Anna.</li>
+    <li>Delle bevande, come il prosecco e i succhi di frutta.</li>
+  </ol>
+</div>
+
+<!-- Prova di Lettura -->
+<h2>4. Prova di Lettura (Simulazione)</h2>
+<p><strong>Instruções:</strong> Leia o e-mail a seguir e responda às perguntas de múltipla escolha.</p>
+<p>
+<strong>Da:</strong> giulia.rossi@email.it<br>
+<strong>A:</strong> info@appartamentibelli.it<br>
+<strong>Oggetto:</strong> Richiesta informazioni per affitto appartamento
+</p>
+<p>
+Spettabile agenzia,<br><br>
+Scrivo in riferimento all'annuncio che ho visto sul vostro sito web per l'appartamento in Via Garibaldi. Sarei molto interessata a ricevere maggiori informazioni.<br><br>
+In particolare, vorrei sapere se l'appartamento è ancora disponibile per l'affitto a partire dal prossimo mese. Io e mio marito stiamo cercando una soluzione a lungo termine. L'annuncio dice che ci sono due camere da letto. Sarebbe possibile sapere se sono entrambe matrimoniali? Inoltre, vorrei chiedere se le spese condominiali sono incluse nel prezzo dell'affitto di 800 euro mensili.<br><br>
+Sarebbe possibile organizzare una visita la prossima settimana? Noi saremmo liberi martedì pomeriggio dopo le 17:00 oppure giovedì mattina.<br><br>
+Ringraziando per l'attenzione, attendo un Vostro gentile riscontro.<br><br>
+Cordiali saluti,<br>
+Giulia Rossi
+<button class="audio-button" onclick="playAudio('Spettabile agenzia, Scrivo in riferimento all\'annuncio che ho visto sul vostro sito web per l\'appartamento in Via Garibaldi. Sarei molto interessata a ricevere maggiori informazioni. In particolare, vorrei sapere se l\'appartamento è ancora disponibile per l\'affitto a partire dal prossimo mese. Io e mio marito stiamo cercando una soluzione a lungo termine. L\'annuncio dice che ci sono due camere da letto. Sarebbe possibile sapere se sono entrambe matrimoniali? Inoltre, vorrei chiedere se le spese condominiali sono incluse nel prezzo dell\'affitto di 800 euro mensili. Sarebbe possibile organizzare una visita la prossima settimana? Noi saremmo liberi martedì pomeriggio dopo le 17:00 oppure giovedì mattina. Ringraziando per l\'attenzione, attendo un Vostro gentile riscontro. Cordiali saluti, Giulia Rossi')">🔊 Ouvir Texto</button>
+</p>
+<p><strong>Domande:</strong></p>
+<p><strong>1. Qual è lo scopo principale di questa e-mail?</strong></p>
+<ol type="A">
+  <li>Comprare un appartamento in Via Garibaldi.</li>
+  <li>Chiedere informazioni e fissare un appuntamento per visitare un appartamento in affitto.</li>
+  <li>Lamentarsi del prezzo dell'affitto di un appartamento.</li>
+</ol>
+<p><strong>2. Quale informazione Giulia NON chiede nell'e-mail?</strong></p>
+<ol type="A">
+  <li>Se le spese condominiali sono incluse nel prezzo.</li>
+  <li>Se è possibile avere un posto auto nel garage.</li>
+  <li>Se entrambe le camere da letto sono matrimoniali.</li>
+</ol>
+
+<!-- Prova di Scrittura -->
+<h2>5. Prova di Scrittura (Simulazione)</h2>
+<div class="secao-exercicios">
+  <h4>Instruções</h4>
+  <p>Complete as duas tarefas de escrita a seguir. Tente usar um vocabulário variado e as estruturas gramaticais que aprendeu (passato prossimo, imperfetto, futuro, condizionale, etc.).</p>
+  
+  <h4>Compito 1: E-mail (circa 80-100 parole)</h4>
+  <p>Um amigo italiano, Luca, te convidou para passar o fim de semana na casa dele no mar, mas você não pode ir. Escreva um e-mail para Luca em que você:</p>
+  <ul>
+      <li>O agradece pelo convite.</li>
+      <li>Explica por que não pode ir (invente um motivo).</li>
+      <li>Propõe um outro programa para fazerem juntos em breve.</li>
+  </ul>
+  
+  <h4>Compito 2: Testo Narrativo (circa 80-100 parole)</h4>
+  <p>Escreva um pequeno texto sobre suas últimas férias. Descreva:</p>
+  <ul>
+      <li>Onde você foi.</li>
+      <li>Com quem você foi.</li>
+      <li>O que você fez e como era o lugar.</li>
+  </ul>
+</div>
+
+<!-- Prova Orale -->
+<h2>6. Prova Orale (Simulazione)</h2>
+<div class="secao-exercicios">
+  <h4>Instruções</h4>
+  <p>Prepare-se para falar sobre os tópicos a seguir. Tente falar por cerca de 1-2 minutos para cada tarefa. Grave sua voz e ouça para corrigir a pronúncia e a fluidez.</p>
+
+  <h4>Parte 1: Presentazione Personale</h4>
+  <p>O examinador dirá: "Buongiorno. Prima di tutto, mi parli un po' di Lei." (Bom dia. Antes de tudo, fale-me um pouco sobre você.) <button class="audio-button" onclick="playAudio('Buongiorno. Prima di tutto, mi parli un po\' di Lei.')">🔊</button></p>
+  <p>Prepare uma apresentação que inclua:</p>
+  <ul>
+      <li>Seu nome, idade e de onde você vem.</li>
+      <li>Sua profissão ou o que você estuda.</li>
+      <li>Por que você está estudando italiano e por que quer a cidadania.</li>
+      <li>Algo sobre seus hobbies e sua família.</li>
+  </ul>
+
+  <h4>Parte 2: Dialogo</h4>
+  <p>Imagine esta situação: Você e um amigo italiano querem organizar uma viagem de fim de semana. O examinador fará o papel do seu amigo. Discutam juntos:</p>
+  <ul>
+      <li>Para onde ir (mare ou montagna?).</li>
+      <li>Quando partir e quando voltar.</li>
+      <li>Como ir (treno ou macchina?).</li>
+      <li>O que fazer durante o fim de semana.</li>
+  </ul>
+  <p>Tente usar frases para fazer propostas ("Potremmo andare..." <button class="audio-button" onclick="playAudio('Potremmo andare...')">🔊</button>), expressar preferências ("Preferirei..." <button class="audio-button" onclick="playAudio('Preferirei...')">🔊</button>) e concordar ou discordar ("Sono d'accordo" <button class="audio-button" onclick="playAudio('Sono d\'accordo')">🔊</button>, "Non sono d'accordo, perché..." <button class="audio-button" onclick="playAudio('Non sono d\'accordo, perché...')">🔊</button>).</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>8. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>La Formalità durante l'Esame</h4>
+  <p>Durante a prova oral, lembre-se de que a situação é formal. É fundamental tratar o examinador por <strong>"Lei"</strong>. Use expressões educadas como "Scusi", "Per favore", "Grazie" e as formas de cortesia dos verbos, como o Condicional (<em>Vorrei, Potrebbe</em>). Evite gírias ou uma linguagem muito coloquial. Mostrar que você sabe distinguir entre o registro formal e informal é uma parte importante da competência linguística no nível B1 e demonstra respeito pela cultura italiana.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>Esta aula foi um <strong>simulado completo</strong> das quatro partes da prova de cidadania B1: <strong>Ascolto, Lettura, Scrittura, Orale</strong>.</li>
+  <li>Revisamos e aplicamos de forma integrada todas as estruturas do <strong>nível A1 e A2</strong>.</li>
+  <li>O objetivo foi familiarizar você com o <strong>formato do exame</strong> e testar sua capacidade de usar a língua em contextos práticos.</li>
+  <li>Parabéns por completar o Módulo 3! Você está muito perto de atingir seu objetivo.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>O verdadeiro desafio é completar as tarefas de escrita e oral deste simulado! Pegue papel e caneta para as tarefas de escrita e use o gravador do seu celular para a prova oral. Tente respeitar os tempos e o número de palavras. É a melhor maneira de testar sua preparação. <em>In bocca al lupo per la tua preparazione!</em> (Boa sorte com a sua preparação!)</p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 3: Prova di Ascolto</h4>
+  <p>Resposta correta: <strong>C</strong> (Delle bevande, come il prosecco e i succhi di frutta.)</p>
+  <h4>Seção 4: Prova di Lettura</h4>
+  <ol>
+    <li>Resposta correta: <strong>B</strong> (Chiedere informazioni e fissare un appuntamento per visitare un appartamento in affitto.)</li>
+    <li>Resposta correta: <strong>B</strong> (Se è possibile avere un posto auto nel garage.)</li>
+  </ol>
+  <h4>Seções 5 e 6 (Scrittura e Orale)</h4>
+  <p>As respostas para estas seções são abertas. O importante é tentar usar o vocabulário e as estruturas gramaticais aprendidas, respeitando as instruções de cada tarefa.</p>
+</div>
+
+<!-- Script para tocar o áudio -->
+<script>
+    function playAudio(text) {
+      // Verifica se o navegador suporta a API
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio que esteja tocando
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais lenta para clareza
+        
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a funcionalidade de áudio.");
+      }
+    }
+</script>
+
+</body>
+</html>
